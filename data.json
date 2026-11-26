@@ -10,14 +10,20 @@
   "whatsapp": "#"
  },
  "results": {
-    "1 GUE-COT": [3, 3],
+  "1 GUE-COT": [3, 3],
   "1 RES-FUM": [2, 2],
   "1 ALC-EST": [7, 3],
-  "2 CHU-RES": [1, 2],
   
+  "2 CHU-RES": [1, 2],
   "2 SIE-ALC": [1, 3],
   "2 COT-NAG": [2, 3],
-  "2 EST-GUE": [5, 1]
+  "2 EST-GUE": [5, 1],
+  "2 FUM-TRI": [3, 3],
+
+  "3 NAG-EST": [3, 6],
+  "3 RES-TRI": [5, 1],
+  "3 CHU-COT": [3, 7],
+  "3 ALC-FUM": [0, 1]
 
 },
  "players": [
@@ -44,7 +50,7 @@
    "pos": "Mediocentro",
    "quote": "",
    "img": "",
-   "goles":0
+   "goles":1
   },
   {
    "name": "Gonzalo González",
@@ -76,7 +82,7 @@
    "pos": "Delantero",
    "quote": "",
    "img": "",
-   "goles":"3"
+   "goles":"7"
   },
   {
    "name": "Hugo",
@@ -116,7 +122,7 @@
    "pos": "Delantero",
    "quote": "",
    "img": "",
-   "goles":0
+   "goles":1
   },
   {
    "name": "Sergio",
