@@ -23,7 +23,13 @@
   "3 NAG-EST": [3, 6],
   "3 RES-TRI": [5, 1],
   "3 CHU-COT": [3, 7],
-  "3 ALC-FUM": [0, 1]
+  "3 ALC-FUM": [0, 1],
+
+  "4 COT-RES": [1, 3],
+  "4 EST-CHU": [2, 0],
+  "4 TRI-ALC": [1, 3],
+  "4 SIE-NAG": [4, 2],
+  "4 FUM-GUE": [2, 1]
 
 },
  "players": [
@@ -74,7 +80,7 @@
    "pos": "Defensa",
    "quote": "",
    "img": "",
-   "goles":0
+   "goles":"1"
   },
   {
    "name": "Carlos",
@@ -82,7 +88,7 @@
    "pos": "Delantero",
    "quote": "",
    "img": "",
-   "goles":"7"
+   "goles":"8"
   },
   {
    "name": "Hugo",
